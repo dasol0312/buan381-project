@@ -1,0 +1,9 @@
+# macOS folder metadata
+.DS_Store
+
+# Unzipped raw data: studentVle.csv is 433 MB, over GitHub's 100 MB limit.
+# The original zip files in data/raw/ are committed instead.
+data/raw/unzipped/
+
+# Course instructions document (not for redistribution)
+BUAN-ECON 381 Project Instructions.html
